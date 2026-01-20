@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+        padding-top: 100px;
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+        flex-wrap: wrap;
+}
+.mon1{
+    flex-direction: row;
+    width: 250px;
+    text-align: center;
+}
+.onp{
+    width: 250px;
+    flex: 1;
+}

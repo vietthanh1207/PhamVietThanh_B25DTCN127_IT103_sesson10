@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.flex-container{
+    width: 100%;
+    height: 500px;
+    background-color: rgb(139, 198, 198);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /*giúp giãn cách các phần tử*/
+    flex-wrap: wrap; /*giúp các phần tử xuống hàng khi không đủ diện tích*/
+}
+.flex-item{
+    width: 200px;
+    height: 200px;
+    color: aliceblue;
+    background-color: rgb(24, 90, 131);
+    border: 1px solid gray;
+    /*các thuộc tính luôn luôn đi với flex-item*/
+
+}
+.flex-item-1{
+    order: 5;
+    flex: 1;
+}
+.flex-item-2{
+    order: 4;
+}
+.flex-item-3{
+    order: 2;
+}
+.flex-item-4{
+    order: 3;
+    flex: 2 ;
+}
+.flex-item-5{
+    order: 1;
+    /*width: calc (100vw - 840px);  */
+
+}
+

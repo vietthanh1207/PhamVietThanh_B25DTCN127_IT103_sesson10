@@ -1,0 +1,36 @@
+body{
+    background-color: gray;
+    color: brown;
+}
+@media screen and (max-width: 480px) {
+
+    body{
+        background-color: lightblue;
+        color: rgb(54, 50, 189);
+    }
+    
+}
+@media screen and (min-width: 481px) and (max-width: 768px) {
+
+    body{
+        background-color: rgb(115, 179, 115);
+        color: saddlebrown;
+    }
+    
+}
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+    body{
+        background-color: rgb(179, 115, 179);
+        color: black;
+    }
+    
+}
+@media screen and (min-width: 1025px) {
+
+    body{
+        background-color: gray;
+        color: rgb(244, 242, 242);
+    }
+    
+}

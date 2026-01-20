@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: gray;
+    height: 100vw;
+    display: flex;
+
+}
+.menu{
+    background-color: blue;
+    width: 250px;
+    
+}
+.main-container{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    background-color: brown;
+    height: 50px;
+    
+}
+.main{
+    background-color: lightgray;
+    flex:1;
+}
